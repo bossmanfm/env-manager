@@ -1,0 +1,16 @@
+{
+  "name": "env-manager",
+  "version": "1.0.0",
+  "description": "Environment variable manager for projects",
+  "main": "src/cli.js",
+  "bin": { "envman": "./src/cli.js" },
+  "scripts": { "start": "node src/cli.js" },
+  "keywords": ["env", "environment", "variable", "manager", "cli"],
+  "author": "bossmanfm",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "dotenv": "^16.3.0"
+  }
+}
